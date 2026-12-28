@@ -1,0 +1,74 @@
+{
+  "dataset": "AISX synthetic single high-contrast shape generator; no real-world dataset",
+  "train_seed": 123,
+  "test_seed": 987,
+  "train_samples": 600,
+  "test_samples": 180,
+  "classification": {
+    "circle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "rectangle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "triangle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 180.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 180.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      60,
+      0,
+      0
+    ],
+    [
+      0,
+      60,
+      0
+    ],
+    [
+      0,
+      0,
+      60
+    ]
+  ],
+  "detection": {
+    "iou_threshold": 0.5,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 180,
+    "fp": 0,
+    "fn": 0,
+    "mean_bbox_iou": 1.0,
+    "mean_mask_iou": 1.0
+  },
+  "latency_ms": {
+    "p50": 3.3506099999840444,
+    "p95": 4.645326850163653,
+    "p99": 9.060581290039028
+  },
+  "model_sha256": "0d3498606897e20df7a520749cc20503f38a43eaa53bae0f8ebb1e0261e68a66",
+  "limits": "Synthetic holdout only, single object, CPU; not COCO mAP, no hardware production claim."
+}

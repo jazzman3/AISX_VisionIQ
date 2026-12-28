@@ -1,0 +1,11 @@
+# Install only approved profiles; heavyweight dependencies may require GPU-specific wheels.
+ultralytics
+transformers
+torch
+opencv-python-headless
+onnx
+onnxruntime
+langgraph
+mcp
+mlflow
+pycocotools
